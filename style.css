@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: radial-gradient(circle at top, #ffe2ef, #fff4d8 45%, #ffe9f3);
+  overflow-x: hidden;
+  color: #3b2430;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  padding: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.screen.active {
+  display: flex;
+}
+
+.card,
+.message-card {
+  width: min(720px, 100%);
+  text-align: center;
+  background: rgba(255, 255, 255, 0.72);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 30px;
+  padding: 28px;
+  box-shadow: 0 20px 60px rgba(150, 70, 100, 0.18);
+  backdrop-filter: blur(12px);
+}
+
+.gif-row {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.gif-row img {
+  width: 165px;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.12);
+}
+
+h1 {
+  font-size: clamp(28px, 5vw, 48px);
+  margin: 10px 0;
+}
+
+h2 {
+  font-size: clamp(28px, 5vw, 46px);
+  margin: 0 0 14px;
+}
+
+.mini {
+  opacity: 0.72;
+}
+
+.buttons {
+  position: relative;
+  height: 125px;
+  margin-top: 26px;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 16px 36px;
+  font-size: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.yes {
+  background: linear-gradient(135deg, #ff78a8, #ff4f8b);
+  color: white;
+  box-shadow: 0 12px 30px rgba(255, 79, 139, 0.30);
+  margin-right: 14px;
+}
+
+.no {
+  position: absolute;
+  left: 52%;
+  top: 0;
+  background: linear-gradient(135deg, #ffffff, #ffe8f3);
+  color: #ff4f8b;
+  box-shadow: 0 12px 30px rgba(255, 79, 139, 0.18);
+  transition:
+    left 0.55s cubic-bezier(.22,1,.36,1),
+    top 0.55s cubic-bezier(.22,1,.36,1),
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.no:hover {
+  box-shadow: 0 16px 38px rgba(255, 79, 139, 0.28);
+}
+
+.message-btn {
+  margin-top: 20px;
+  background: linear-gradient(135deg, #ffd76b, #ffbf3f);
+  color: #3b2430;
+  box-shadow: 0 10px 24px rgba(255, 191, 63, 0.35);
+}
+
+#confettiBox {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.confetti {
+  position: absolute;
+  top: -30px;
+  animation: fall 3.3s linear forwards;
+  font-size: 26px;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+.message-card {
+  line-height: 1.75;
+  font-size: 20px;
+}
+
+.dad-photo {
+  width: min(330px, 100%);
+  max-height: 430px;
+  object-fit: cover;
+  border-radius: 26px;
+  margin: 10px auto 20px;
+  display: block;
+  box-shadow: 0 14px 34px rgba(0,0,0,0.16);
+  animation: photoIn 1s ease forwards;
+}
+
+@keyframes photoIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 520px) {
+  .card,
+  .message-card {
+    padding: 20px;
+  }
+
+  .gif-row img {
+    width: 135px;
+    height: 105px;
+  }
+
+  .buttons {
+    height: 165px;
+  }
+
+  button {
+    font-size: 18px;
+    padding: 14px 28px;
+  }
+}

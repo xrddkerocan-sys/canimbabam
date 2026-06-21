@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Babalar Günü Hediyesi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="questionScreen" class="screen active">
+      <div class="card">
+        <div class="gif-row">
+          <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Tatlı kedi gif" />
+          <img src="https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif" alt="Tatlı yavru kedi gif" />
+        </div>
+
+        <h1>Dünyanın en iyi babası olduğuna emin misin?</h1>
+        <p class="mini">Cevap verirken dikkatli ol çünkü hayır biraz korkak çıktı :)</p>
+
+        <div class="buttons" id="buttonArea">
+          <button id="yesBtn" class="yes">Evet</button>
+          <button id="noBtn" class="no">Hayır</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="celebrateScreen" class="screen">
+      <div class="card celebration-card">
+        <h2>Ben de öyle düşünüyordum ❤️</h2>
+        <p>Bu hediye sana özel hazırlandı babacım</p>
+        <button id="messageBtn" class="message-btn">Mesajı Gör</button>
+      </div>
+      <div id="confettiBox"></div>
+    </section>
+
+    <section id="messageScreen" class="screen">
+      <div class="message-card">
+        <h2>İyi ki babamsın</h2>
+
+        <img class="dad-photo" src="assets/baba-foto.jpeg" alt="Babamla bebeklik fotoğrafım" onerror="this.style.display='none'" />
+
+        <p>
+          Babacım iyi ki varsın iyi ki benim babamsın. Beni büyüttün, başımda durdun, bana sahip çıktın ve beni kötü yollardan uzak tuttun. Bazen söyleyemesem de yaptığın her şeyin değerini biliyorum. Senin emeğin, sabrın ve sevginden dolayı çok şanslıyım.
+        </p>
+        <p>
+          Bugün sadece Babalar Günü değil, benim için sana teşekkür etme günü. İyi ki varsın, iyi ki babamsın. Seni çok seviyorum.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
